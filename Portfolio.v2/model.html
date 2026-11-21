@@ -5,20 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Model — Laura Jumper®</title>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="jumper.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body class="projects-page model-page">
 
+  <!-- Navigation bar: stays at the top of the screen while you scroll -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">LJ®</a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="digital-art.html">Digital Art</a>
+        <a href="physical-design.html">Physical Design</a>
+        <a href="photography.html">Photography</a>
+        <a href="model.html" aria-current="page">Model</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span class="nav-place">Denver, CO</span>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </div>
+  </header>
+
   <div class="container">
 
-    <!-- Small labels at the top -->
-    <div class="labels">
-      <a href="jumper.html">← Index</a>
-      <span>( Model )</span>
-      <span>LJ®</span>
-      <span>Denver, CO</span>
-      <a href="jumper.html#contact">Contact</a>
-    </div>
 
     <!-- Page title -->
     <h1>Model<span class="reg">®</span></h1>
@@ -116,7 +124,7 @@
     </section>
 
     <!-- Link to the next page -->
-    <a class="next" href="jumper.html">
+    <a class="next" href="index.html">
       <span>Next</span>
       <strong>Back to Index →</strong>
     </a>
@@ -129,12 +137,12 @@
         <p>Student, creative, learning</p>
       </div>
       <div>
-        <a class="link" href="jumpermlaura@gmail.com">jumpermlaura@gmail.com</a>
+        <a class="link" href="mailto:hello@example.com">hello@example.com</a>
       </div>
     </footer>
 
   </div>
 
-  <script src="jumper.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

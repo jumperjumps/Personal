@@ -5,27 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Laura Jumper®</title>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="jumper.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Navigation bar: stays at the top of the screen while you scroll -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">LJ®</a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="digital-art.html">Digital Art</a>
+        <a href="physical-design.html">Physical Design</a>
+        <a href="photography.html">Photography</a>
+        <a href="model.html">Model</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span class="nav-place">Denver, CO</span>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </div>
+  </header>
+
   <div class="container">
 
-    <!-- Small labels at the top -->
-    <div class="labels">
-      <span>( Portfolio )</span>
-      <span>LJ®</span>
-      <span>39.74°N / 104.99°W</span>
-      <span>Denver, CO</span>
-      <a href="#contact">Contact</a>
-    </div>
 
     <!-- Your name -->
     <h1>Laura Jumper<span class="reg">®</span></h1>
 
     <!-- Hero: big photo, text, small photo + number -->
     <section class="hero">
-      <div class="photo hero-photo"><img src="assets/side.webp" alt="hero image"></div>
+      <div class="photo hero-photo"><img src="assets/side.webp" alt="Laura Jumper against a white backdrop"></div>
 
       <div class="hero-text">
         <h2>Between the physical<br>and the digital</h2>
@@ -33,7 +41,10 @@
         <a class="link" href="#work">See my work</a>
       </div>
 
-     
+      <div class="hero-side">
+        <div class="photo small-photo">Detail</div>
+        <div class="big-number">26</div>
+      </div>
     </section>
 
   </div>
@@ -53,49 +64,49 @@
     <!-- Work -->
     <section class="work" id="work">
       <div class="work-top">
-        <div class="big-number work-number">Portfolio<br>Work</div>
+        <div class="big-number work-number">24//26</div>
         <div class="project-list">
-          <a href="digital-art.html"><span>Digital art</span><span>2026</span></a>
-          <a href="physical-design.html"><span>Physical design</span><span>2026</span></a>
-          <a href="photography.html"><span>Photography</span><span>2026</span></a>
           <a href="model.html"><span>Model</span><span>2026</span></a>
+          <a href="physical-design.html"><span>Physical design</span><span>2025</span></a>
+          <a href="digital-art.html"><span>Digital art</span><span>2025</span></a>
+          <a href="photography.html"><span>Photography</span><span>2024</span></a>
         </div>
       </div>
 
       <div class="project-grid">
-        <a href="digital-art.html">
-          <div class="photo shape-square">Photo</div>
-          <p class="caption"><span>Digital art</span><span>03</span></p>
+        <a href="model.html">
+          <div class="photo shape-wide">Photo</div>
+          <p class="caption"><span>Model</span><span>01</span></p>
         </a>
         <a href="physical-design.html">
           <div class="photo shape-tall">Photo</div>
           <p class="caption"><span>Physical design</span><span>02</span></p>
         </a>
+        <a href="digital-art.html">
+          <div class="photo shape-square">Photo</div>
+          <p class="caption"><span>Digital art</span><span>03</span></p>
+        </a>
         <a href="photography.html">
           <div class="photo shape-tall">Photo</div>
           <p class="caption"><span>Photography</span><span>04</span></p>
-        </a>
-         <a href="model.html">
-          <div class="photo shape-wide">Photo</div>
-          <p class="caption"><span>Model</span><span>01</span></p>
         </a>
       </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer" id="contact">
-      <h3>Let’s create<br>together.</h3>
+      <h3>Let’s make<br>something.</h3>
       <div>
         <p>Denver, CO</p>
         <p>Student, creative, learning</p>
       </div>
       <div>
-        <a class="link" href="mailto:jumpermlaura@gmail.com">jumpermlaura@gmail.com</a>
+        <a class="link" href="mailto:hello@example.com">hello@example.com</a>
       </div>
     </footer>
 
   </div>
 
-  <script src="jumper.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
