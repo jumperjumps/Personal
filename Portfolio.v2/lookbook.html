@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Model Lookbook — Laura Jumper®</title><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><style>
+/* Project detail pages: responsive artwork and readable page widths. */
+.detail-page main.container { width: 100%; max-width: 1100px; min-width: 0; }
+.detail-page h1 { white-space: normal; overflow-wrap: anywhere; font-size: clamp(32px, 7vw, 88px); }
+.detail-page .detail-figure { width: 100%; max-width: 960px; min-width: 0; margin: 0 auto 48px; }
+.detail-page .detail-figure img { display: block; width: 100%; max-width: 100%; height: auto; object-fit: contain; }
+.detail-page .detail-intro, .detail-page .next { flex-wrap: wrap; gap: 12px; }
+.detail-page .footer { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); gap: 24px; overflow-wrap: anywhere; }
+.detail-page .footer h3 { font-size: clamp(32px, 5vw, 68px); }
+@media (max-width: 800px) {
+  .detail-page .footer { grid-template-columns: minmax(0, 1fr); }
+  .detail-page .detail-figure { margin-bottom: 32px; }
+}
+</style></head><body class="case-page detail-page"><header class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">LJ®</a>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="digital-art.html" aria-current="page">Digital Art</a>
+        <a href="physical-design.html">Physical Design</a>
+        <a href="photography.html">Photography</a>
+        <a href="model.html">Model</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <span class="nav-place">Denver, CO</span>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </div>
+  </header><main class="container"><a class="case-back" href="digital-art.html">← Digital Art</a><p class="detail-kicker">02 / Personal branding — September 2026</p><h1>Model Lookbook<span class="reg">®</span></h1><div class="page-intro detail-intro"><p>Editorial design / Independent project</p></div><figure class="detail-figure"><figcaption>Complete lookbook</figcaption><img src="assets/lookbook/full-1.jpg" alt="Complete lookbook" loading="lazy"></figure><a class="next" href="digital-art.html"><span>Back</span><strong>Digital Art →</strong></a><footer class="footer" id="contact">
+      <h3>Let’s make<br>something.</h3>
+      <div>
+        <p>Denver, CO</p>
+        <p>Student, creative, learning</p>
+      </div>
+      <div>
+        <a class="link" href="mailto:hello@example.com">hello@example.com</a>
+      </div>
+    </footer></main><script src="script.js"></script></body></html>

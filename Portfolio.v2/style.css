@@ -724,3 +724,22 @@ h1 {
   .two-up { grid-template-columns: 1fr; }
   .screens { grid-template-columns: 1fr 1fr; gap: 12px; }
 }
+
+/* Model lookbook: preserve the original editorial image proportions. */
+.lookbook-project .lookbook-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; aspect-ratio: auto; align-self: start; align-items: start; }
+.lookbook-gallery img { display: block; width: 100%; height: auto; }
+.lookbook-gallery .lookbook-cover { grid-column: 1 / -1; }
+.lookbook-project .credits dd { text-align: right; }
+@media (max-width: 480px) { .lookbook-project .lookbook-gallery { grid-template-columns: 1fr; } }
+
+/* Symphony print project: keep complete artwork visible. */
+.symphony-project .symphony-gallery { display: grid; gap: 12px; aspect-ratio: auto; align-self: start; min-width: 0; }
+.symphony-gallery a, .symphony-gallery img { display: block; width: 100%; height: auto; }
+.symphony-project .credits dd { text-align: right; }
+
+/* Bus to Show: paired promotional artwork. */
+.bts-project .bts-gallery { display: grid; gap: 16px; aspect-ratio: auto; align-self: start; min-width: 0; }
+.bts-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin: 0; }
+.bts-pair a, .bts-pair img { display: block; width: 100%; height: auto; }
+.bts-pair figcaption { grid-column: 1 / -1; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+@media (max-width: 480px) { .bts-pair { grid-template-columns: 1fr; } }
