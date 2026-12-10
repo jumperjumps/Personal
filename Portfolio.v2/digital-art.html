@@ -6,6 +6,10 @@
   <title>Digital Art — Laura Jumper®</title>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .case-study-preview-frame { position: relative; min-width: 0; aspect-ratio: 4 / 3; overflow: hidden; background: #e7e4dd; }
+    .case-study-preview-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; }
+  </style>
 </head>
 <body class="projects-page">
 
@@ -55,13 +59,15 @@
     <section class="projects">
 
       <article class="project">
-        <a class="photo project-photo" href="case-study.html">Redesign preview</a>
+        <div class="photo project-photo case-study-preview-frame">
+          <img src="assets/case-study/preview.png" alt="Redesigning the Digital Journey to the Zoo case study screenshot" loading="lazy">
+        </div>
         <div class="project-info">
           <p class="project-number"><span>01 — Case study</span><span>2026</span></p>
           <div>
-            <h2>Project name</h2>
-            <p class="project-description">A short description of the website redesign: what it was, what you changed and what happened. Two or three sentences works well.</p>
-            <a class="link case-link" href="case-study.html">Read the case study →</a>
+            <h2>Redesigning the Digital Journey to the Zoo</h2>
+            <p class="project-description">A research-driven redesign of the Cheyenne Mountain Zoo website, focused on simplifying ticket purchasing, improving navigation, and bringing the excitement of visiting the zoo into the digital experience. Through usability testing, iterative wireframing, and interactive prototyping in Figma, I explored how functionality and visual design can work together to create a more intuitive and engaging user experience.</p>
+            <a class="link case-link" href="case-study.html">View Full Case Study →</a>
           </div>
           <dl class="credits">
             <div><dt>Role</dt><dd>UX designer, researcher</dd></div>

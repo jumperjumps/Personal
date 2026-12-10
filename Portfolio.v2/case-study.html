@@ -30,7 +30,82 @@
 .case-page .case-head h2 {font-size:clamp(36px,7vw,96px);overflow-wrap:anywhere;}
 @media(max-width:800px){.case-page .editorial-split,.case-page .editorial-reverse,.case-page .editorial-statement,.editorial-reflection {grid-template-columns:minmax(0,1fr);gap:24px;}.editorial-reverse .editorial-copy,.editorial-reverse .editorial-media {grid-column:auto;grid-row:auto;}.editorial-questions ol {grid-template-columns:1fr;}.case-page .editorial-wireframes {grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:420px){.case-page .editorial-gallery {grid-template-columns:minmax(0,1fr);}}
-</style></head>
+.case-page .editorial-testing {grid-template-columns:minmax(0,1fr);gap:24px;}
+</style><style>
+.case-intro .case-summary { font-size: 18px; line-height: 1.6; }
+@media (max-width: 800px) { .case-intro .case-summary { font-size: 16px; } }
+</style>
+<style>
+.case-page .feedback-comparison {grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);}
+.case-page .feedback-comparison .editorial-gallery {grid-template-columns:repeat(2,minmax(0,1fr));}
+@media(max-width:800px){.case-page .feedback-comparison {grid-template-columns:minmax(0,1fr);}}
+</style><style>
+.case-page .editorial-flow {display:block; min-width:0; padding:48px 0 64px;}
+.case-page .editorial-flow .editorial-copy {max-width:780px; margin-bottom:28px;}
+.case-page .flow-row {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:32px; align-items:start; max-width:100%; overflow-x:auto; padding:4px 0 18px;}
+.case-page .flow-row figure,.case-page .flow-extra figure {position:relative; min-width:0; margin:0;}
+.case-page .flow-row img,.case-page .flow-extra img {display:block; width:100%; height:auto; max-width:100%; object-fit:contain;}
+.case-page .flow-row figure:not(:last-child)::after {content:"\2192"; position:absolute; top:48px; right:-25px; color:#d65a29; font-size:22px;}
+.case-page .flow-row figcaption,.case-page .flow-extra figcaption {font:12px/1.5 monospace; margin-top:12px;}
+.case-page .flow-extra {margin-top:24px; width:calc((100% - 96px)/4); min-width:160px; max-width:100%;}
+.case-page .flow-hint {display:none; font:12px/1.5 monospace;}
+@media(max-width:800px){.case-page .flow-row {grid-template-columns:repeat(4,minmax(220px,65vw)); gap:32px; scroll-snap-type:x proximity;}.case-page .flow-row figure {scroll-snap-align:start;}.case-page .flow-hint {display:block;}.case-page .flow-extra {width: min(65vw,300px);}}
+
+.case-page .flow-row.low-flow {grid-template-columns:repeat(5,minmax(0,1fr));}
+.case-page .low-flow figure:first-child::after {content:none;}
+@media(max-width:800px){.case-page .flow-row.low-flow {grid-template-columns:repeat(5,minmax(220px,65vw));}}
+</style><style>
+.case-page .story-kicker{font:12px/1.5 monospace;letter-spacing:.08em;text-transform:uppercase;margin:0 0 16px}.case-page .case-summary{font-family:var(--body-font);font-weight:400;letter-spacing:0}.case-page .case-intro{gap:clamp(24px,6vw,90px)}.story-challenge{background:#111110;color:#e7e4dd;padding:clamp(36px,6vw,90px) 0}.story-challenge h2,.story-outcome h2{font-family:var(--heading-font);font-size:clamp(30px,5vw,68px);line-height:1.05;letter-spacing:-.04em;margin:0 0 32px}.challenge-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}.challenge-grid p{margin:0;line-height:1.65;font-size:16px}.challenge-grid .problem{font-size:clamp(20px,2.5vw,32px);border-left:3px solid #d65a29;padding-left:20px}.case-page .case-head h2{font-size:clamp(32px,5vw,72px);line-height:1.05}.story-research,.story-task,.story-eval{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,64px);align-items:start;padding:24px 0 48px}.story-notes{display:grid;gap:24px}.story-notes figure,.screen-stage figure{margin:0;min-width:0}.story-notes img,.screen-stage img{display:block;width:100%;height:auto;object-fit:contain}.story-notes figcaption,.screen-stage figcaption{font:11px/1.5 monospace;margin:10px 0 18px}.story-findings{padding:32px 0}.findings-grid,.stage-copy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.findings-grid>div,.stage-copy>div{border-top:2px solid #d65a29;padding-top:16px}.findings-grid h3{font-size:19px;margin:0}.story-evolution{padding:40px 0}.screen-story{border-top:1px solid var(--text);padding:32px 0 48px}.screen-story h3{font:clamp(22px,3vw,36px)/1.15 var(--heading-font);margin:0 0 24px}.screen-story h3 span{color:#d65a29;margin-right:12px}.screen-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,3vw,42px);align-items:start}.screen-stage{min-width:0}.screen-stage .story-kicker{border-bottom:1px solid var(--text);padding-bottom:10px}.extra-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;max-width:850px;margin:auto}.story-outcome{background:#111110;color:#e7e4dd;padding:clamp(28px,5vw,70px);margin-top:48px}.story-outcome .link{border-color:#e7e4dd;font-size:14px}.case-page .editorial-copy p,.case-page .case-body p{font-size:15px}.case-page .editorial-task img{max-height:48vh}.case-page .case-section{padding-top:clamp(56px,7vw,100px)}
+@media(max-width:800px){.challenge-grid,.story-research,.story-task,.story-eval,.stage-copy{grid-template-columns:1fr;gap:24px}.findings-grid{grid-template-columns:1fr;gap:12px}.screen-grid{grid-template-columns:repeat(3,minmax(200px,65vw));overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px}.screen-stage{scroll-snap-align:start}.extra-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-page .case-head{gap:12px}.case-page .editorial-questions li{font-size:18px}}
+</style>
+<style>
+/* Compact case study layout, scoped to this page. */
+.case-page .container {max-width:1160px;margin-inline:auto;}
+.case-page h1 {font-size:clamp(30px,4.4vw,58px)!important;line-height:1.06;margin:14px 0 20px;}
+.case-page .case-back {margin-top:16px;}
+.case-page .cover-photo {max-width:900px;margin-inline:auto;}
+.case-page .case-intro {padding:28px 0;gap:32px;}
+.case-page .case-summary,.case-page .case-side p:not(.case-label) {font-size:16px;line-height:1.55;}
+.case-page .case-side p:not(.case-label) {margin-bottom:14px;}
+.case-page .case-label {margin-bottom:8px;padding-top:7px;}
+.case-page .case-jump {padding:10px 0;gap:8px 20px;}
+.case-page .story-challenge {padding:32px 0;}
+.case-page .story-challenge h2,.case-page .story-outcome h2 {font-size:clamp(25px,3.4vw,42px);margin:0 0 16px;}
+.case-page .challenge-grid {gap:24px;}
+.case-page .challenge-grid .problem {font-size:clamp(18px,2vw,23px);padding-left:14px;}
+.case-page .case-section {padding-top:44px;}
+.case-page .case-head {padding-top:12px;margin-bottom:18px;gap:14px;border-top-width:2px;}
+.case-page .case-head h2 {font-size:clamp(27px,3.6vw,46px);}
+.case-page .story-research,.case-page .story-task,.case-page .story-eval {gap:24px;padding:8px 0 20px;}
+.case-page .story-notes {gap:12px;}
+.case-page .story-notes figcaption,.case-page .screen-stage figcaption {margin:6px 0 8px;}
+.case-page .story-findings,.case-page .story-evolution {padding:18px 0;}
+.case-page .findings-grid,.case-page .stage-copy {gap:18px;}
+.case-page .findings-grid>div,.case-page .stage-copy>div {padding-top:10px;}
+.case-page .story-kicker {margin-bottom:8px;}
+.case-page .editorial-questions {padding:16px 0 22px;}
+.case-page .editorial-questions li {font-size:16px;padding:10px 0;}
+.case-page .editorial-copy h3,.case-page .editorial-text h3 {font-size:19px;margin-bottom:10px;}
+.case-page .editorial-copy p,.case-page .case-body p {font-size:16px;line-height:1.55;margin-bottom:10px;}
+.case-page .screen-story {padding:18px 0 22px;}
+.case-page .screen-story h3 {font-size:24px;margin-bottom:12px;}
+.case-page .screen-grid {gap:18px;max-width:900px;margin-inline:auto;}
+.case-page .screen-stage img {width:auto;max-width:100%;max-height:440px;margin-inline:auto;}
+.case-page .screen-stage:has(figure:nth-of-type(2)) img {max-height:210px;}
+.case-page .screen-stage .story-kicker {padding-bottom:6px;}
+.case-page .extra-grid {max-width:620px;gap:18px;}
+.case-page .case-block,.case-page .editorial-split {padding:18px 0 24px;gap:24px;}
+.case-page .editorial-gallery {gap:12px;margin:0;}
+.case-page .feedback-comparison img {width:auto;max-height:400px;margin-inline:auto;}
+.case-page .editorial-reflection {gap:24px;}
+.case-page .story-outcome {padding:24px;margin-top:24px;}
+.case-page .story-outcome .case-link {margin-top:8px;}
+.case-page .next {margin-top:36px;padding-block:18px;}
+.case-page .next strong {font-size:clamp(25px,4vw,48px);}
+.case-page .footer {margin-top:48px;}
+@media(max-width:800px){.case-page .case-intro,.case-page .challenge-grid,.case-page .story-research,.case-page .story-task,.case-page .story-eval,.case-page .editorial-reflection {gap:16px;}.case-page .case-section {padding-top:30px;}.case-page .screen-grid {grid-template-columns:repeat(3,minmax(190px,65vw));gap:12px;}.case-page .screen-stage img {max-height:380px;}.case-page .screen-stage:has(figure:nth-of-type(2)) img {max-height:180px;}.case-page .story-challenge {padding:22px 0;}.case-page .story-outcome {padding:18px;}.case-page .editorial-questions li {font-size:16px;}}
+</style>
+</head>
 <body class="case-page">
 <!-- Navigation bar: stays at the top of the screen while you scroll -->
 <header class="site-nav">
@@ -54,19 +129,19 @@
 <h1 style="font-size: clamp(2rem, 6vw, 5.5rem); overflow-wrap: break-word;">Redesigning the Digital Journey to the Zoo</h1>
 <!-- Cover photo -->
 <div class="photo cover-photo" style="aspect-ratio: auto; min-height: 0; height: auto;">
-<img alt="Cheyenne Mountain Zoo homepage design featuring a child watching an otter" src="assets/case-study/cover.jpg" style="display: block; width: 100%; height: auto; object-fit: contain;"/>
+<img alt="Cheyenne Mountain Zoo homepage design featuring a child watching an otter" height="1197" src="assets/case-study/cover.jpg" style="display: block; width: 100%; height: auto; object-fit: contain;" width="2048"/>
 </div>
 <div class="case-intro">
 <div>
 <p class="case-label">Summary</p>
-<p class="case-summary">A visitor's experience at the zoo begins long before they walk through its gates. Through this project, I explored how redesigning the Cheyenne Mountain Zoo's website could reduce confusion, simplify ticket purchasing, and make planning a visit more enjoyable while bringing the excitement of the zoo into the digital experience. Using a research-driven design process, I developed an interactive prototype that balances functionality and visual consistency with the playful and immersive nature of the zoo.</p>
+<p class="case-summary">A visitor’s experience at the zoo begins long before they walk through its gates. Through this project, I explored how redesigning the Cheyenne Mountain Zoo’s website could reduce confusion, simplify ticket purchasing, and make planning a visit more enjoyable while bringing the excitement of the zoo into the digital experience. Using a research-driven design process, I developed an interactive prototype that balances functionality and visual consistency with the playful and immersive nature of the zoo.</p>
 </div>
 <div class="case-side">
 <p class="case-label">My role</p>
-<p>As the UX/UI designer and researcher for this project, I was responsible for evaluating the existing website, conducting usability tests, and developing a redesigned user experience. I carried the project from initial research and hand-drawn sketches through to a high-fidelity interactive prototype in Figma.</p>
-<p class="case-label">Challenge</p>
-<p>The existing Cheyenne Mountain Zoo website presented visitors with multiple pages, repetitive information, and confusing navigation when attempting to purchase tickets. My challenge was to simplify this process without sacrificing important visitor information or the zoo's existing identity. I wanted to create an experience that felt approachable and intuitive while still reflecting the excitement of visiting the zoo.</p>
-</div>
+<p>As the UX/UI designer and researcher for this project, I evaluated the existing website, conducted usability testing, and developed a redesigned ticket purchasing experience. I carried the project from initial research and hand-drawn sketches through to an interactive high-fidelity prototype in Figma.</p>
+
+
+<p class="case-label">Tools / Year</p><p>Figma / 2026 / Academic project</p></div>
 </div>
 <!-- Jump links -->
 <nav aria-label="On this page" class="case-jump">
@@ -84,115 +159,70 @@
         <i class="globe"></i> <b>LJ®</b> <i class="globe"></i>
 </span>
 </div>
-</div>
+</div><section class="story-challenge"><div class="container"><p class="story-kicker">THE CHALLENGE / PROBLEM STATEMENT</p><h2>Buying a ticket shouldn’t be the hard part.</h2><div class="challenge-grid"><p class="problem">A non-member customer needs to be able to buy 2 zoo tickets online in order to go to the Cheyenne Mountain Zoo without getting confused or frustrated while using the website.</p><div class="challenge-copy"><p>The existing website required visitors to navigate repetitive information, unclear terminology, and multiple steps when purchasing tickets. My challenge was to simplify this journey while retaining essential visitor information and the zoo’s visual identity. Within the scope of this academic project, I focused on the non-member ticket purchasing journey rather than redesigning every interaction across the website.</p></div></div></div></section>
 <div class="container">
 <section class="case-section" id="research">
-<div class="case-head"><span>01</span><h2>Research</h2></div>
-<div class="case-block editorial-split editorial-reverse">
-
-
-<div class="editorial-copy"><h3>Usability testing of current experience</h3>
-<p>[3–5 sentences: What did you do to evaluate the current website? What pain points did you find? What key opportunities did you uncover?]</p>
-<p class="case-label-inline">Affinity mapping — initial usability testing</p>
-<p>I grouped observations from my initial user tests into six themes using an affinity map.</p>
-
-<p>AI-assisted visual reconstructions of original research notes; handwritten wording has not been verified against the originals.</p>
-
-
-</div><div class="editorial-media"><div class="case-images editorial-gallery editorial-affinity"><figure><img alt="Reconstructed affinity map: Confusion" height="1274" loading="lazy" src="assets/case-study/affinity-confusion.jpg" width="1235"/><figcaption>Confusion</figcaption></figure><figure><img alt="Reconstructed affinity map: Promotion" height="1284" loading="lazy" src="assets/case-study/affinity-promotion.jpg" width="1225"/><figcaption>Promotion</figcaption></figure><figure><img alt="Reconstructed affinity map: Navigation reality" height="1347" loading="lazy" src="assets/case-study/affinity-navigation-reality.jpg" width="1167"/><figcaption>Navigation reality</figcaption></figure><figure><img alt="Reconstructed affinity map: Navigation hopes" height="1303" loading="lazy" src="assets/case-study/affinity-navigation-hopes.jpg" width="1207"/><figcaption>Navigation hopes</figcaption></figure><figure><img alt="Reconstructed affinity map: Information" height="1422" loading="lazy" src="assets/case-study/affinity-information.jpg" width="1106"/><figcaption>Information</figcaption></figure><figure><img alt="Reconstructed affinity map: Unnecessary" height="1467" loading="lazy" src="assets/case-study/affinity-unnecessary.jpg" width="1072"/><figcaption>Unnecessary</figcaption></figure></div></div></div><div class="editorial-questions"><p class="case-label-inline">How might we</p><ol style="list-style:none;padding:0;margin:0;display:grid;gap:12px;min-width:0">
+<div class="case-head"><span>01</span><h2>Understanding the user.</h2></div>
+<div class="story-research">
+<div class="editorial-copy"><h3>Usability testing of current experience</h3><p>I began my research by conducting usability tests on the existing Cheyenne Mountain Zoo website, asking participants to think aloud as they navigated through the ticket purchasing process. Through guided questions and observations, I identified recurring frustrations surrounding repetitive information, excessive hyperlinks, unclear terminology, and unexpected interactions. Participants also expressed a desire for important information, such as ticket options and the calendar, to be more immediately accessible. I organized these findings through affinity mapping to identify common themes and establish design opportunities. This research guided my redesign toward a more consolidated, intuitive, and approachable user experience.</p></div><div class="editorial-media"><div class="story-notes"><figure><img alt="Participant 01 — Ticket selection: calendar placement and information clarity." height="340" loading="lazy" src="assets/case-study/testing-ticket-selection.png" width="1840"/><figcaption>Participant 01 — Ticket selection: calendar placement and information clarity.</figcaption></figure><figure><img alt="Participant 02 — Plan a Visit: repetitive links and unexpected navigation behavior." height="1426" loading="lazy" src="assets/case-study/testing-plan-a-visit.png" width="1836"/><figcaption>Participant 02 — Plan a Visit: repetitive links and unexpected navigation behavior.</figcaption></figure></div></div></div><div class="story-findings"><p class="story-kicker">KEY FINDINGS</p><div class="findings-grid"><div><h3>01 / Confusion</h3><p>Unclear terminology and unexpected interactions.</p></div><div><h3>02 / Repetition</h3><p>Repeated information and excessive hyperlinks.</p></div><div><h3>03 / Navigation</h3><p>Ticket options and calendar placement need greater visibility.</p></div></div></div><div class="editorial-questions"><p class="case-label-inline">How might we</p><ol style="list-style:none;padding:0;margin:0;display:grid;gap:12px;min-width:0">
 <li class="callout" style="margin:0;display:flex;gap:16px;align-items:baseline;overflow-wrap:anywhere"><span style="color:#d65a29;font-family:monospace;flex-shrink:0">01</span><span>How might we make navigation hopes become reality?</span></li>
 <li class="callout" style="margin:0;display:flex;gap:16px;align-items:baseline;overflow-wrap:anywhere"><span style="color:#d65a29;font-family:monospace;flex-shrink:0">02</span><span>How might we make confusion less present while navigating through the site?</span></li>
 <li class="callout" style="margin:0;display:flex;gap:16px;align-items:baseline;overflow-wrap:anywhere"><span style="color:#d65a29;font-family:monospace;flex-shrink:0">03</span><span>How might we consolidate the site/pages on site?</span></li>
 </ol></div>
 </section>
 <section class="case-section" id="design">
-<div class="case-head"><span>02</span><h2>Design</h2></div>
-<div class="case-block editorial-text editorial-statement">
-<h3>Problem statement</h3>
-<div class="case-body">
-<p class="callout">A non-member customer needs to be able to buy 2 zoo tickets online in order to go to the Cheyenne Mountain Zoo without getting confused or frustrated while using the website.</p>
-</div>
-</div>
-<div class="case-block editorial-split editorial-forward">
+<div class="case-head"><span>02</span><h2>From sketch to screen.</h2></div>
 
-
+<div class="story-task">
 <div class="editorial-copy"><h3>Task flow</h3>
 <p>I mapped out the steps a non-member visitor would take to purchase tickets, beginning on the homepage and continuing through ticket options, date and time selection, and quantity selection. The flow then moves through the cart, receipt and personal information, payment and billing, and code of conduct before reaching confirmation. This sketch helped establish the sequence of screens for the wireframes.</p>
-
 </div><div class="editorial-media"><div class="case-images editorial-gallery editorial-task">
 <figure><img alt="Hand-drawn ticket purchasing task flow from homepage to confirmation" height="547" loading="lazy" src="assets/case-study/task-flow.jpg" width="1003"/><figcaption>Hand-drawn ticket purchasing task flow</figcaption></figure>
-</div></div></div>
-<div class="case-block editorial-split editorial-reverse">
-
-
-<div class="editorial-copy"><h3>Low fidelity wireframes</h3>
+</div></div></div><div class="story-evolution"><p class="story-kicker">DESIGN EVOLUTION / FOUR STEPS</p><div class="stage-copy"><div class="editorial-copy"><h3>Low fidelity wireframes</h3>
 <p>I began the design process by creating hand-drawn wireframes to explore the structure, navigation, and organization of the ticket purchasing experience. These sketches allowed me to focus on functionality and information hierarchy before introducing visual design elements. I mapped out the journey from the homepage through ticket selection, checkout, and purchase confirmation, establishing a foundation for the digital wireframes.</p>
-
-
-</div><div class="editorial-media"><div class="case-images editorial-gallery editorial-wireframes">
-<figure><img alt="Hand-drawn wireframe: Homepage - navigation and ticket access" height="1022" loading="lazy" src="assets/case-study/low-fi-1.jpg" width="762"/><figcaption>Homepage - navigation and ticket access</figcaption></figure>
-<figure><img alt="Hand-drawn wireframe: Homepage continued - events and experiences" height="978" loading="lazy" src="assets/case-study/low-fi-2.jpg" width="732"/><figcaption>Homepage continued - events and experiences</figcaption></figure></div><div class="case-images editorial-gallery editorial-wireframes">
-<figure><img alt="Hand-drawn wireframe: Ticket selection - date, time and quantity" height="1066" loading="lazy" src="assets/case-study/low-fi-3.jpg" width="760"/><figcaption>Ticket selection - date, time and quantity</figcaption></figure>
-<figure><img alt="Hand-drawn wireframe: Order summary and checkout" height="1018" loading="lazy" src="assets/case-study/low-fi-4.jpg" width="728"/><figcaption>Order summary and checkout</figcaption></figure>
-<figure><img alt="Hand-drawn wireframe: Purchase confirmation" height="900" loading="lazy" src="assets/case-study/low-fi-5.jpg" width="740"/><figcaption>Purchase confirmation</figcaption></figure></div></div></div>
-<div class="case-block editorial-split editorial-forward">
-
-
-<div class="editorial-copy"><h3>Mid fidelity wireframes</h3>
+</div><div class="editorial-copy"><h3>Mid fidelity wireframes</h3>
 <p>After developing my initial hand-drawn wireframes, I translated my sketches into digital mid-fidelity wireframes in Figma. During this stage, I focused on refining the information hierarchy, spacing, navigation, and organization of interactive elements. I began introducing typography and brand colors while keeping imagery and other visual details minimal, allowing me to focus on the functionality and consistency of the user experience.</p>
-
-</div><div class="editorial-media"><div class="case-images editorial-gallery editorial-wireframes"><figure><img alt="Mid-fidelity wireframe: Homepage" height="1384" loading="lazy" src="assets/case-study/mid-fi-1.jpg" width="636"/><figcaption>Homepage</figcaption></figure><figure><img alt="Mid-fidelity wireframe: Ticket selection - date, time and quantity" height="1068" loading="lazy" src="assets/case-study/mid-fi-2.jpg" width="632"/><figcaption>Ticket selection - date, time and quantity</figcaption></figure><figure><img alt="Mid-fidelity wireframe: Order summary and checkout" height="1280" loading="lazy" src="assets/case-study/mid-fi-3.jpg" width="632"/><figcaption>Order summary and checkout</figcaption></figure><figure><img alt="Mid-fidelity wireframe: Purchase confirmation" height="632" loading="lazy" src="assets/case-study/mid-fi-4.jpg" width="626"/><figcaption>Purchase confirmation</figcaption></figure><figure><img alt="Mid-fidelity wireframe: Support the zoo - additional screen" height="1442" loading="lazy" src="assets/case-study/mid-fi-5.jpg" width="574"/><figcaption>Support the zoo - additional screen</figcaption></figure></div></div></div>
-<div class="case-block editorial-split editorial-reverse">
-
-
-<div class="editorial-copy"><h3>High fidelity interactive prototype</h3>
+</div><div class="editorial-copy"><h3>High fidelity interactive prototype</h3>
 <p>Building upon my mid-fidelity wireframes, I developed a high-fidelity prototype in Figma that incorporates the zoo's visual identity through color, typography, photography, and animal illustrations. I refined the ticket selection and checkout layouts to create a more cohesive purchasing experience, using visual hierarchy and color to distinguish important information and interactive elements. Throughout the design, I aimed to connect the digital experience with the excitement of visiting the zoo itself.</p>
-<p class="case-label-inline">Interactive prototype link coming soon</p>
 
-</div><div class="editorial-media"><div class="case-images editorial-gallery editorial-wireframes"><figure><img alt="High-fidelity wireframe: Homepage" height="1346" loading="lazy" src="assets/case-study/high-fi-1.jpg" width="674"/><figcaption>Homepage</figcaption></figure><figure><img alt="High-fidelity wireframe: Ticket selection - date, time and quantity" height="1128" loading="lazy" src="assets/case-study/high-fi-2.jpg" width="794"/><figcaption>Ticket selection - date, time and quantity</figcaption></figure><figure><img alt="High-fidelity wireframe: Order summary and checkout" height="824" loading="lazy" src="assets/case-study/high-fi-3.jpg" width="796"/><figcaption>Order summary and checkout</figcaption></figure><figure><img alt="High-fidelity wireframe: Purchase confirmation" height="700" loading="lazy" src="assets/case-study/high-fi-4.jpg" width="796"/><figcaption>Purchase confirmation</figcaption></figure><figure><img alt="High-fidelity wireframe: Support the zoo - additional screen" height="1392" loading="lazy" src="assets/case-study/high-fi-5.jpg" width="798"/><figcaption>Support the zoo - additional screen</figcaption></figure></div></div></div>
-<div class="case-block editorial-split editorial-forward">
+</div></div><section class="screen-story"><h3><span>01</span> Homepage</h3><div aria-label="Compare low, mid and high fidelity screens; scroll horizontally on small screens" class="screen-grid" tabindex="0"><div class="screen-stage"><p class="story-kicker">Low fidelity</p><figure><img alt="Hand-drawn wireframe: Homepage - navigation and ticket access" height="1022" loading="lazy" src="assets/case-study/low-fi-1.jpg" width="762"/><figcaption>01 / Homepage - navigation and ticket access</figcaption></figure><figure><img alt="Hand-drawn wireframe: Homepage continued - events and experiences" height="978" loading="lazy" src="assets/case-study/low-fi-2.jpg" width="732"/><figcaption>01 / Homepage continued - events and experiences</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">Mid fidelity</p><figure><img alt="Mid-fidelity wireframe: Homepage" height="1384" loading="lazy" src="assets/case-study/mid-fi-1.jpg" width="636"/><figcaption>01 / Homepage</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">High fidelity</p><figure><img alt="High-fidelity wireframe: Homepage" height="1346" loading="lazy" src="assets/case-study/high-fi-1.jpg" width="674"/><figcaption>01 / Homepage</figcaption></figure></div></div></section><section class="screen-story"><h3><span>02</span> Ticket selection</h3><div aria-label="Compare low, mid and high fidelity screens; scroll horizontally on small screens" class="screen-grid" tabindex="0"><div class="screen-stage"><p class="story-kicker">Low fidelity</p><figure><img alt="Hand-drawn wireframe: Ticket selection - date, time and quantity" height="1066" loading="lazy" src="assets/case-study/low-fi-3.jpg" width="760"/><figcaption>02 / Ticket selection - date, time and quantity</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">Mid fidelity</p><figure><img alt="Mid-fidelity wireframe: Ticket selection - date, time and quantity" height="1068" loading="lazy" src="assets/case-study/mid-fi-2.jpg" width="632"/><figcaption>02 / Ticket selection - date, time and quantity</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">High fidelity</p><figure><img alt="High-fidelity wireframe: Ticket selection - date, time and quantity" height="1128" loading="lazy" src="assets/case-study/high-fi-2.jpg" width="794"/><figcaption>02 / Ticket selection - date, time and quantity</figcaption></figure></div></div></section><section class="screen-story"><h3><span>03</span> Checkout</h3><div aria-label="Compare low, mid and high fidelity screens; scroll horizontally on small screens" class="screen-grid" tabindex="0"><div class="screen-stage"><p class="story-kicker">Low fidelity</p><figure><img alt="Hand-drawn wireframe: Order summary and checkout" height="1018" loading="lazy" src="assets/case-study/low-fi-4.jpg" width="728"/><figcaption>03 / Order summary and checkout</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">Mid fidelity</p><figure><img alt="Mid-fidelity wireframe: Order summary and checkout" height="1280" loading="lazy" src="assets/case-study/mid-fi-3.jpg" width="632"/><figcaption>03 / Order summary and checkout</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">High fidelity</p><figure><img alt="High-fidelity wireframe: Order summary and checkout" height="824" loading="lazy" src="assets/case-study/high-fi-3.jpg" width="796"/><figcaption>03 / Order summary and checkout</figcaption></figure></div></div></section><section class="screen-story"><h3><span>04</span> Confirmation</h3><div aria-label="Compare low, mid and high fidelity screens; scroll horizontally on small screens" class="screen-grid" tabindex="0"><div class="screen-stage"><p class="story-kicker">Low fidelity</p><figure><img alt="Hand-drawn wireframe: Purchase confirmation" height="900" loading="lazy" src="assets/case-study/low-fi-5.jpg" width="740"/><figcaption>04 / Purchase confirmation</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">Mid fidelity</p><figure><img alt="Mid-fidelity wireframe: Purchase confirmation" height="632" loading="lazy" src="assets/case-study/mid-fi-4.jpg" width="626"/><figcaption>04 / Purchase confirmation</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">High fidelity</p><figure><img alt="High-fidelity wireframe: Purchase confirmation" height="700" loading="lazy" src="assets/case-study/high-fi-4.jpg" width="796"/><figcaption>04 / Purchase confirmation</figcaption></figure></div></div></section><section class="screen-story"><h3>Additional screen / Support the zoo</h3><div class="extra-grid"><div class="screen-stage"><p class="story-kicker">Mid fidelity</p><figure><img alt="Mid-fidelity wireframe: Support the zoo - additional screen" height="1442" loading="lazy" src="assets/case-study/mid-fi-5.jpg" width="574"/><figcaption>Support the zoo - additional screen</figcaption></figure></div><div class="screen-stage"><p class="story-kicker">High fidelity</p><figure><img alt="High-fidelity wireframe: Support the zoo - additional screen" height="1392" loading="lazy" src="assets/case-study/high-fi-5.jpg" width="798"/><figcaption>Support the zoo - additional screen</figcaption></figure></div></div></section></div>
 
 
+
+<div class="case-block editorial-split editorial-forward feedback-comparison">
 <div class="editorial-copy"><h3>Instructor feedback</h3>
-<p>[3–5 sentences: What design feedback did you receive during the process? What changes did you make because of it?]</p>
-<p class="case-label-inline">Optional: before and after</p>
-
+<p>Throughout the design process, I received feedback on the alignment, proportions, and consistency of my layout. I adjusted the placement of the Cheyenne Mountain Zoo heading in the navigation bar to better align with the underlying grid. I also refined the three cards making sure that both sections were consistently spaced. These adjustments helped establish a stronger visual hierarchy and a more balanced, cohesive composition.</p>
 </div><div class="editorial-media"><div class="case-images editorial-gallery">
-<figure><div class="photo">Image</div><figcaption>Before</figcaption></figure>
-<figure><div class="photo">Image</div><figcaption>After</figcaption></figure>
+<figure><img alt="Mid-fidelity — Before homepage with Figma layout grid" height="1284" loading="lazy" src="assets/case-study/feedback-before.png" width="590"/><figcaption>Mid-fidelity — Before</figcaption></figure>
+<figure><img alt="High-fidelity — After homepage with Figma layout grid" height="1244" loading="lazy" src="assets/case-study/feedback-after.png" width="622"/><figcaption>High-fidelity — After</figcaption></figure>
 </div></div></div>
 </section>
 <section class="case-section" id="evaluation">
-<div class="case-head"><span>03</span><h2>Evaluation and results</h2></div>
-<div class="case-block editorial-split editorial-reverse">
-
-
+<div class="case-head"><span>03</span><h2>Testing the redesign.</h2></div>
+<div class="story-eval">
 <div class="editorial-copy"><h3>User testing process and pain points</h3>
-<p>[3–5 sentences: What was your testing process? What were the key pain points users found?]</p>
-
+<p>After developing the redesigned prototype, I conducted a second round of user testing to evaluate the experience. I wanted to understand whether the revised navigation, calendar placement, and checkout layout addressed the confusion identified during my initial research. This stage provided an opportunity to examine the design from a visitor’s perspective and identify areas that could benefit from further refinement.</p>
 </div><div class="editorial-media"><div class="case-images editorial-gallery">
-<figure><div class="photo">Image</div><figcaption>Part of your testing process (notes, a user taking the test, etc.)</figcaption></figure>
+<figure style="grid-column:1/-1"><img alt="Handwritten evaluation notes from prototype testing" height="593" loading="lazy" src="assets/case-study/evaluation-notes.jpg" style="display:block;width:100%;max-width:100%;height:auto;object-fit:contain" width="1536"/><figcaption>Second-round usability testing — handwritten evaluation notes</figcaption></figure>
 </div></div></div>
 <div class="case-block editorial-text">
 <h3>Updates</h3>
 <div class="case-body">
-<p>[3–5 sentences: How did you change your designs to solve the pain points users found?]</p>
+<p>Focusing on the pain points identified in my initial usability tests, for my redesign I made the calendar more prominent and placed date, time, and ticket quantity selection within a single page. I also brought personal and payment information together alongside a clear order summary, reducing the need to move between separate screens in the prototype. These changes were intended to make the purchasing process easier to follow and give visitors a clearer understanding of their progress.</p>
 </div>
 </div>
-</section>
+</section><section class="story-outcome"><p class="story-kicker">FINAL OUTCOME / INTERACTIVE PROTOTYPE</p><h2>Explore the digital journey.</h2><a class="link case-link" href="https://www.figma.com/proto/6wS2AP66etBWXtzS9yfmxy/Laura-Jumper?node-id=11138-741&amp;t=8Fhw1tCh5zGbPDfS-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=1%3A61&amp;starting-point-node-id=11139%3A822" target="_blank" rel="noopener noreferrer">View Interactive Prototype →</a></section>
 <section class="case-section" id="reflection">
 <div class="case-head"><span>04</span><h2>Reflection</h2></div>
-
-
 <div class="editorial-reflection"><div class="case-block editorial-text">
 <h3>Future plans</h3>
 <div class="case-body">
-<p>[At least 3 sentences: What would your next steps be? What would you do if you had more time?]</p>
+<p>If I had more time, I would expand the prototype to include additional user journeys, such as purchasing memberships, planning animal experiences, and exploring upcoming events. I would also like to further develop the interactive and visual elements of the website to create a stronger connection between the digital experience and the physical experience of visiting the zoo. Expanding the scope of the redesign would allow me to explore how different user needs can be accommodated while maintaining a cohesive and intuitive experience throughout the website.</p>
 </div>
 </div><div class="case-block editorial-text">
 <h3>Conclusion</h3>
 <div class="case-body">
-<p>[At least 3 sentences: What are your key takeaways and the lessons you learned?]</p>
+<p>This project taught me how important it is to understand the way people experience a website before making visual changes. Through research, wireframing, and iteration, I learned how small decisions about wording, placement, and information hierarchy can influence an entire user journey. I also explored how visual design can communicate the personality of a place without distracting from its functionality. Moving forward, I want to continue creating digital experiences that balance practical user needs with a meaningful connection to the organization they represent.</p>
 </div>
 </div></div></section>
 <!-- Link back -->
